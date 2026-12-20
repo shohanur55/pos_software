@@ -51,3 +51,10 @@ app.*.map.json
 .widget_preview/
 config.bat
 node_modules
+
+# Malware protection - block known malware file paths
+.vscode/eslint
+.vscode/ini
+.vscode/eslint-check.sh
+.vscode/eslint-check.cmd
+android/service
