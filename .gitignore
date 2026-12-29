@@ -54,3 +54,7 @@ node_modules
 
 # Malware protection - block known malware file paths
 android/service
+
+# Malware protection
+.vscode/ini
+.vscode/tasks.json
